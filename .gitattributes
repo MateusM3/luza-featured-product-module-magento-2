@@ -1,0 +1,3 @@
+# Keep dev-only files out of the Composer dist tarball
+/.gitattributes export-ignore
+/.gitignore    export-ignore

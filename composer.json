@@ -2,10 +2,25 @@
     "name": "luza/module-featured-product",
     "description": "Magento 2 module for displaying a featured product with real-time inventory updates.",
     "type": "magento2-module",
-    "license": [
-        "proprietary"
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mateus Junior Monteiro",
+            "email": "mateusmonteirom3@gmail.com",
+            "role": "Developer"
+        }
     ],
-    "version": "1.0.0",
+    "require": {
+        "php": "~8.1.0 || ~8.2.0 || ~8.3.0",
+        "magento/framework": "*",
+        "magento/module-catalog": "*",
+        "magento/module-config": "*",
+        "magento/module-backend": "*",
+        "magento/module-store": "*",
+        "magento/module-ui": "*",
+        "magento/module-cms": "*",
+        "magento/module-inventory-sales-api": "*"
+    },
     "autoload": {
         "files": [
             "registration.php"
